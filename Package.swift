@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SwiftEngineSDK",
-            url: "https://github.com/MoneyLion/engine-mobile-native-sdk/releases/download/1.3.1/SwiftEngineSDK-1.3.1.xcframework.zip",
-            checksum: "9ec42cc3b1712cb9af8eb6a5a59ec12a9148668188e90bfa0ed973ec3bac3d9f"
+            url: "https://github.com/MoneyLion/engine-mobile-native-sdk/releases/download/1.3.2/SwiftEngineSDK-1.3.2.xcframework.zip",
+            checksum: "3ccd7f6366fef7ae628327a303b26d70386bf9301e0c6cf16dacdbacb0f5c56d"
         ),
     ]
 )
